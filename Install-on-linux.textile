@@ -118,3 +118,5 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1970", GROUP="plu
 <code>mkdir device</code>
 <code>cd device</code>
 <code>ln -s /usr/local/lib/libextio_genesis.so ./</code>
+<code>cd..</code>
+<code>./ExpertSDR</code>
