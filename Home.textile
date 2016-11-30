@@ -1,5 +1,7 @@
 This documentation was write for Voyager Linux based on Xubuntu distribution - http://voyagerlive.org/ - Ubuntu 16.04.1 LTS
-* First we install git and then we clone the source code in our computer:
+
+* First we install git and then we clone the source code in our computer
+
 <code>sudo apt-get install git</code>
 <code>mkdir ~/git</code>
 <code>cd git</code>
@@ -7,7 +9,9 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 <code>git clone https://github.com/wd8rde/libDttSP</code>
 <code>git clone https://github.com/wd8rde/libExtio_genesis</code>
 <code>sudo apt-get install git</code>
-*To build and install library libDttSP.so
+
+* To build and install library libDttSP.so
+
 <code>cd libDttSP</code>
 <code>sudo apt-get install build-essential</code>
 <code>sudo apt-get install libtool</code>
@@ -20,3 +24,33 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 <code>sudo make install</code>
 <code>sudo ldconfig</code>
 <code>cd ..</code>
+
+* To build and install libextio_genesis.so
+
+<code>cd libExtio_genesis</code>
+<code>sudo apt-get install libhidapi-dev</code>
+<code>./bootstrap</code>
+<code>./configure</code>
+<code>make</code>
+<code>sudo make install</code>
+<code>sudo ldconfig</code>
+<code>cd ..</code>
+
+* To build OpenExpertSDR with qt4
+
+<code>cd OpenExpertSDR</code>
+<code>sudo apt-get install qt4-qmake</code>
+<code>sudo apt-get install libqt4-dev-bin</code>
+<code>sudo apt-get install libqt4-opengl-dev</code>
+<code>sudo apt-get install portaudio19-dev</code>
+#check what qt version you have
+<code>qmake -v</code>
+#result should be
+#QMake version 2.01a
+#Using Qt version 4.8.7 in /usr/lib/x86_64-linux-gnu
+<code>qmake ExpertSDR.pro</code>
+<code>make</code>
+<code>mkdir ~/ExpertSDR</code>
+<code>cp ExpertSDR ~/ExpertSDR/</code>
+<code>cd ~/ExpertSDR/</code>
+<code>./ExpertSDR</code>
