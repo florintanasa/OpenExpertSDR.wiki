@@ -2,4 +2,5 @@
 For this we need a stable generator where we know the frequency and level of signal.
 I have a good comb generator from [SV1OBT](http://www.jel.gr/store/index.php?route=product/product&path=59&product_id=47) capable to generate signal with know frequency and level from 1900 kHz to 1420380 kHz. Of ourse after you calibrate the sdr software you can discover another intermediate signal where we now know the frequency and level because this is a comb generator.
 After we installed the OpenExpertSDR correctly we started the software and see if the message from the window "SDR device is connected"
+
 <a href="http://en.zimagez.com/zimage/oesdr1.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr1.png" alt="Photo hosted by zimagez.com" /></a>
