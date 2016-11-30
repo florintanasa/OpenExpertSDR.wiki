@@ -70,15 +70,14 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 
 <code>qtchooser -list-versions</code>
 
-# aper a list
-
-<code>4</code>
-<code>5</code>
-<code>default</code>
-<code>qt4-x86_64-linux-gnu</code>
-<code>qt4</code>
-<code>qt5-x86_64-linux-gnu</code>
-<code>qt5</code>
+#aper a list
+#4
+#5
+#default
+#qt4-x86_64-linux-gnu
+#qt4
+#qt5-x86_64-linux-gnu
+#qt5
 
 #chose qt5
 
