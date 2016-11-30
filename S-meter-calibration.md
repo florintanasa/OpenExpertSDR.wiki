@@ -14,5 +14,10 @@ After that we press button Start Calibration to open Calibrator window.
 
 <a href="http://en.zimagez.com/zimage/oesdr3.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr3.png" alt="Photo hosted by zimagez.com" /></a>
 
+After we press Next button we can insert our knowing exact output frequency from generator and them we press Next again 
+
+<a href="http://en.zimagez.com/zimage/oesdr4.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr4.png" alt="Photo hosted by zimagez.com" /></a>
+
+
 
 
