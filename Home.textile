@@ -43,14 +43,58 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 <code>sudo apt-get install libqt4-dev-bin</code>
 <code>sudo apt-get install libqt4-opengl-dev</code>
 <code>sudo apt-get install portaudio19-dev</code>
+
 #check what qt version you have
+
 <code>qmake -v</code>
+ 
 #result should be
 #QMake version 2.01a
 #Using Qt version 4.8.7 in /usr/lib/x86_64-linux-gnu
+
 <code>qmake ExpertSDR.pro</code>
 <code>make</code>
 <code>mkdir ~/ExpertSDR</code>
 <code>cp ExpertSDR ~/ExpertSDR/</code>
 <code>cd ~/ExpertSDR/</code>
 <code>./ExpertSDR</code>
+
+*  To build ExpertSDR also with qt5
+
+<code>cd ~/git/OpenExpertSDR/</code>
+<code>make clean</code>
+<code>sudo apt-get install qt5-qmake</code>
+<code>sudo apt-get install qtbase5-dev-tools</code>
+
+#check what qt version you have
+
+<code>qtchooser -list-versions</code>
+
+# aper a list
+
+<code>4</code>
+<code>5</code>
+<code>default</code>
+<code>qt4-x86_64-linux-gnu</code>
+<code>qt4</code>
+<code>qt5-x86_64-linux-gnu</code>
+<code>qt5</code>
+
+#chose qt5
+
+<code>export QT_SELECT=qt5</code>
+
+#verify version of qmake
+
+<code>qmake -v</code>
+
+#result should be
+#QMake version 3.0
+#Using Qt version 5.5.1 in /usr/lib/x86_64-linux-gnu
+
+<code>sudo apt-get install libqt5opengl5-dev</code>
+<code>qmake ExpertSDR.pro</code>
+<code>make</code>
+<code>cp ExpertSDR ~/ExpertSDR/ExpertSDR_qt5</code>
+<code>cd ~/ExpertSDR/</code>
+<code>./ExpertSDR_qt5</code>
