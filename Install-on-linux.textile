@@ -99,7 +99,7 @@ This documentation was write for "Voyager Linux":http://voyagerlive.org/  based 
 
 * To let regular user to have acces at usb G59/G11 board is necessary to add rules in udev
 
-Now we create a file named 26-xSDR.rules with your favorite editor in /etc/udev/rules.d
+Now we create a file named 26-xSDR.rules with your favorite editor (nano or mousepad or gedit) in /etc/udev/rules.d
 
 <code>sudo nano -w /etc/udev/rules.d/26-xSDR.rules</code>
 
@@ -110,7 +110,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1971", GROUP="plu
 #xSDR - rules for G59 SDR
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1970", GROUP="plugdev", MODE="0660"
 
-#and now users from group plugdev have access to write/read from device G59 or G11
+#after we save and close the file the users from group plugdev have access to write/read from device G59 or G11 but to load new modification for new users in linux is better to reboot in this moment
 
 * To test how work with G59 or G11
 
