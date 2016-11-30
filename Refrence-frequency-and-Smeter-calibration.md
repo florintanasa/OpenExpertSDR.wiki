@@ -1,4 +1,4 @@
-# Calibration s-meter
+# Calibration reference frequency and s-meter
 For this we need a stable generator where we know the frequency and level of signal.
 I have a good comb generator from [SV1OBT](http://www.jel.gr/store/index.php?route=product/product&path=59&product_id=47) capable to generate signal with know frequency and level from 1900 kHz to 1420380 kHz. Of ourse after you calibrate the sdr software you can discover another intermediate signal where we now know the frequency and level because this is a comb generator.
 After we installed the OpenExpertSDR correctly we started the software and see if the message from the window "SDR device is connected"
@@ -9,6 +9,7 @@ After that we press button Options to open Options windows
 
 <a href="http://en.zimagez.com/zimage/oesdr2.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr2.png" alt="Photo hosted by zimagez.com" /></a>
 
+After that we finished calibration for reference frequency and we continue to calibrate the S-meter level 
 How you can see my VFOA is set to the frequency output from my comb generator 14101150 Hz.
 After that we press button Start Calibration to open Calibrator window.
 
