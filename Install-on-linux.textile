@@ -1,4 +1,4 @@
-This documentation was write for Voyager Linux based on Xubuntu distribution - http://voyagerlive.org/ - Ubuntu 16.04.1 LTS
+This documentation was write for "Voyager Linux":http://voyagerlive.org/  based on Xubuntu distribution 16.04.1 LTS
 
 * First we install git and then we clone the source code in our computer
 
