@@ -23,6 +23,7 @@ After we press Next button we can insert our knowing exact output frequency from
 Also if we not have a good stable reference frequency generator can we use:
 * another transceiver
 * a knowing signal from radio station
+
 Next I made calibration for reference signal frequency using a radio station China, after 7200kHz exist many stations.
 
 <a href="http://en.zimagez.com/zimage/oesdr7.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr7.png" alt="Photo hosted by zimagez.com" /></a>
