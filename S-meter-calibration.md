@@ -9,4 +9,10 @@ After that we press button Options to open Options windows
 
 <a href="http://en.zimagez.com/zimage/oesdr2.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr2.png" alt="Photo hosted by zimagez.com" /></a>
 
+How you can see my VFOA is set to the frequency output from my comb generator.
+After that we press button Start Calibration to open Calibrator window.
+
+<a href="http://en.zimagez.com/zimage/oesdr3.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr3.png" alt="Photo hosted by zimagez.com" /></a>
+
+
 
