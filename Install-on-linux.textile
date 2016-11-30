@@ -101,7 +101,7 @@ This documentation was write for "Voyager Linux":http://voyagerlive.org/  based 
 
 Now we create a file named 26-xSDR.rules with your favorite editor in /etc/udev/rules.d
 
-<code>sudo nano -w /etc/udev/rules.d/26-xSDR.rules<code/>
+<code>sudo nano -w /etc/udev/rules.d/26-xSDR.rules</code>
 
 #and we add this lines
 
