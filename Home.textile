@@ -8,11 +8,10 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 <code>git clone https://github.com/florintanasa/OpenExpertSDR</code> 
 <code>git clone https://github.com/wd8rde/libDttSP</code>
 <code>git clone https://github.com/wd8rde/libExtio_genesis</code>
-<code>sudo apt-get install git</code>
 
 * To build and install library libDttSP.so
 
-<code>cd libDttSP</code>
+<code>cd ~/git/libDttSP</code>
 <code>sudo apt-get install build-essential</code>
 <code>sudo apt-get install libtool</code>
 <code>sudo apt-get install libfftw3-dev</code>
@@ -27,7 +26,7 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 
 * To build and install libextio_genesis.so
 
-<code>cd libExtio_genesis</code>
+<code>cd ~/git/libExtio_genesis</code>
 <code>sudo apt-get install libhidapi-dev</code>
 <code>./bootstrap</code>
 <code>./configure</code>
@@ -38,7 +37,7 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 
 * To build OpenExpertSDR with qt4
 
-<code>cd OpenExpertSDR</code>
+<code>cd ~/git/OpenExpertSDR</code>
 <code>sudo apt-get install qt4-qmake</code>
 <code>sudo apt-get install libqt4-dev-bin</code>
 <code>sudo apt-get install libqt4-opengl-dev</code>
@@ -97,3 +96,25 @@ This documentation was write for Voyager Linux based on Xubuntu distribution - h
 <code>cp ExpertSDR ~/ExpertSDR/ExpertSDR_qt5</code>
 <code>cd ~/ExpertSDR/</code>
 <code>./ExpertSDR_qt5</code>
+
+* To let regular user to have acces at usb G59/G11 board is necessary to add rules in udev
+
+Now we create a file named 26-xSDR.rules with your favorite editor in /etc/udev/rules.d
+
+<code>sudo nano -w /etc/udev/rules.d/26-xSDR.rules<code/>
+
+#and we add this lines
+
+#xSDR - rules for G11 SDR
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1971", GROUP="plugdev", MODE="0660"
+#xSDR - rules for G59 SDR
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1970", GROUP="plugdev", MODE="0660"
+
+#and now users from group plugdev have access to write/read from device G59 or G11
+
+* To test how work with G59 or G11
+
+<code>cd ~/ExpertSDR/</code>
+<code>mkdir device</code>
+<code>cd device</code>
+<code>ln -s /usr/local/lib/libextio_genesis.so ./</code>
