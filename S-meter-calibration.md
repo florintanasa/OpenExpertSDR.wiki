@@ -4,3 +4,9 @@ I have a good comb generator from [SV1OBT](http://www.jel.gr/store/index.php?rou
 After we installed the OpenExpertSDR correctly we started the software and see if the message from the window "SDR device is connected"
 
 <a href="http://en.zimagez.com/zimage/oesdr1.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr1.png" alt="Photo hosted by zimagez.com" /></a>
+
+After that we press button Options to open Options windows
+
+<a href="http://en.zimagez.com/zimage/oesdr2.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr2.png" alt="Photo hosted by zimagez.com" /></a>
+
+
