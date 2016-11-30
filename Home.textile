@@ -1,0 +1,22 @@
+This documentation was write for Voyager Linux based on Xubuntu distribution - http://voyagerlive.org/ - Ubuntu 16.04.1 LTS
+* First we install git and then we clone the source code in our computer:
+<code>sudo apt-get install git</code>
+<code>mkdir ~/git</code>
+<code>cd git</code>
+<code>git clone https://github.com/florintanasa/OpenExpertSDR</code> 
+<code>git clone https://github.com/wd8rde/libDttSP</code>
+<code>git clone https://github.com/wd8rde/libExtio_genesis</code>
+<code>sudo apt-get install git</code>
+*To build and install library libDttSP.so
+<code>cd libDttSP</code>
+<code>sudo apt-get install build-essential</code>
+<code>sudo apt-get install libtool</code>
+<code>sudo apt-get install libfftw3-dev</code>
+<code>sudo apt-get install libjack-jackd2-dev</code>
+<code>sudo apt-get install liblo-dev</code>
+<code>./bootstrap</code>
+<code>./configure</code>
+<code>make</code>
+<code>sudo make install</code>
+<code>sudo ldconfig</code>
+<code>cd ..</code>
