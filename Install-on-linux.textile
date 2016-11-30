@@ -4,7 +4,7 @@ This documentation was write for "Voyager Linux":http://voyagerlive.org/  based 
 
 <code>sudo apt-get install git</code>
 <code>mkdir ~/git</code>
-<code>cd git</code>
+<code>cd ~/git</code>
 <code>git clone https://github.com/florintanasa/OpenExpertSDR</code> 
 <code>git clone https://github.com/wd8rde/libDttSP</code>
 <code>git clone https://github.com/wd8rde/libExtio_genesis</code>
