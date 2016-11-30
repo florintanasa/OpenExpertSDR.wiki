@@ -21,7 +21,10 @@ After we press Next button we can insert our knowing exact output frequency from
 <a href="http://en.zimagez.com/zimage/oesdr4.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr4.png" alt="Photo hosted by zimagez.com" /></a>
 
 ## Calibration S-meter level
-Now we continue to second step for calibration the S-meter level
+Now we continue with second step for calibration the S-meter level where is necessary to knowing our signal level
+
+<a href="http://en.zimagez.com/zimage/oesdr5.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr5.png" alt="Photo hosted by zimagez.com" /></a>
+
 
 
 
