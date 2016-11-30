@@ -1,0 +1,3 @@
+# Calibration s-meter
+For this we need a stable generator where we know the frequency and level of signal.
+I have a good comb generator from [SV1OBT](http://www.jel.gr/store/index.php?route=product/product&path=59&product_id=47) capable to generate signal with know frequency and level from 1900 kHz to 1420380 kHz. Of ourse after you calibrate the sdr software you can discover another intermediate signal where we now know the frequency and level because this is a comb generator.
