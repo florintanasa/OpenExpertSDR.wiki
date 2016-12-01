@@ -13,6 +13,9 @@ This documentation was write for "Voyager Linux":http://voyagerlive.org/  based 
 
 <code>cd ~/git/libDttSP</code>
 <code>sudo apt-get install build-essential</code>
+<code>sudo apt-get install autoconf</code>
+<code>sudo apt-get install autotools-dev</code>
+<code>sudo apt-get install automake</code>
 <code>sudo apt-get install libtool</code>
 <code>sudo apt-get install libfftw3-dev</code>
 <code>sudo apt-get install libjack-jackd2-dev</code>
