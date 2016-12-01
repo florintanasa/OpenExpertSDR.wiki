@@ -17,7 +17,7 @@ My sound card is Xonar U7:
   <img src="http://www.zimagez.com/miniature/capturdeecran2016-12-0109-37-28.php" />
 </a>
 
-We connect the wire from a.c. voltmeter at jack 3,5mm from line out sound card cable at GND and tip, then we press **Start** button from 50Hz sound generator and the we write reading voltage values like in next picture:
+We connect the wire from a.c. voltmeter at jack 3,5mm from line out sound card cable at GND and tip, then we press **Start** button from 50Hz sound generator and the we write reading voltage values in **Out voltage** box like in next picture:
 
 <a href="http://en.zimagez.com/zimage/oesdr8.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr8.png" alt="Photo hosted by zimagez.com" /></a>
 
