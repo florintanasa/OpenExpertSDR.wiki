@@ -145,7 +145,7 @@ We check if our user name is in dialout group
 <code>cat /etc/group | grep dialout</code>
 
 #if answer is something like next line 
-#dialout:x:20:
+#dialout: x :20:
 #so my user is not in group **dialout** but the group exist and is necessary to add our user in group
 
 <code>sudo gpasswd -a $(whoami) dialout</code>
