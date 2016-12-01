@@ -161,5 +161,5 @@ We edit /etc/modules and add the line with module name tty0tty to load module at
 #add this line
 tty0tty
 
-**IMPORTANT: ##AFTER EVERY KERNEL UPDATE IS NECESSARY TO RECOMPILE KERNEL MODULE***
+**IMPORTANT: AFTER EVERY KERNEL UPDATE IS NECESSARY TO RECOMPILE KERNEL MODULE***
 
