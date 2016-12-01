@@ -9,9 +9,16 @@ First we prepare to connect the dummy load to power-meter at **Antenna** connect
 Then we check the cable from line out from sound card **do not be connected** at our SDR board.
 
 After that we check the output to our sound card to have volume set at 100%.
-In linux we open an console and with **alsamixer** command we check volume to our sounde card and set to 100% if is not.
+
+In linux we open an console and with **alsamixer** command we check volume to our sound card and set to 100% if is not.
 My sound card is Xonar U7:
 
 <a href="http://www.zimagez.com/zimage/capturdeecran2016-12-0109-37-28.php">
   <img src="http://www.zimagez.com/miniature/capturdeecran2016-12-0109-37-28.php" />
 </a>
+
+We connect the wire from a.c. voltmeter at jack 3,5mm from line out sound card cable at GND and tip, then we press **Start** button from 50Hz sound generator and the we write reading voltage values like in next picture:
+
+<a href="http://en.zimagez.com/zimage/oesdr8.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/miniature/oesdr8.png" alt="Photo hosted by zimagez.com" /></a>
+
+
