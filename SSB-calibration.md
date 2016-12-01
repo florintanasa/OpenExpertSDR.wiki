@@ -1,6 +1,6 @@
 # Microphone calibration
 
-To calibrate the microphone level we use the slider **MIC**, equalizer for TX in principal, like in next picture.
+To calibrate the microphone level we use the slider **MIC**, equalizer for TX, Mic in gain, in principal, like in next picture.
 
 For this is good to have another transceiver with some one to hear us and we emitting in dummy load.
 
