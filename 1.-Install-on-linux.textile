@@ -123,3 +123,41 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1970", GROUP="plu
 <code>ln -s /usr/local/lib/libextio_genesis.so ./</code>
 <code>cd..</code>
 <code>./ExpertSDR</code>
+
+* Install virtual serial driver needed for CAT control
+
+<code>cd ~/git</code>
+<code>git clone https://github.com/freemed/tty0tty</code>
+<code>cd tty0tty/module</code>
+<code>make</code>
+<code>sudo cp tty0tty.ko /lib/modules/$(uname -r)/kernel/drivers/tty/serial/</code>
+<code>sudo depmod -a</code>
+<code>sudo modprobe tty0tty</code>
+
+Now we create a file named 98-udev-tnt.rules with your favorite editor (nano or mousepad or gedit) in /etc/udev/rules.d
+
+<code>sudo nano -w /etc/udev/rules.d/98-udev-tnt.rules</code>
+
+#and we add this lines
+KERNEL=="tnt[0-9]*", GROUP="dialout"
+
+We check if our user name is in dialout group
+<code>cat /etc/group | grep dialout</code>
+
+#if answer is something like next line 
+#dialout:x:20:
+#so my user is not in group **dialout** but the group exist and is necessary to add our user in group
+
+<code>sudo gpasswd -a $(whoami) dialout</code>
+
+#**if only** our answer is empty string this mean group dialout not exist is necessary to add this group first
+<code>sudo groupadd dialout</code>
+We edit /etc/modules and add the line with module name tty0tty to load module at every boot
+
+<code>sudo nano -w /etc/modules</code>
+
+#add this line
+tty0tty
+
+
+
