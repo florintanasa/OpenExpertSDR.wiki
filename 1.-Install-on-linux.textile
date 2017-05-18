@@ -141,7 +141,7 @@ Now we create a file named 98-udev-tnt.rules with your favorite editor (nano or 
 <code>sudo nano -w /etc/udev/rules.d/98-udev-tnt.rules</code>
 
 #and we add this line
-KERNEL=="tnt?", GROUP="dialout", MODE="0666"
+<code>KERNEL=="tnt?", GROUP="dialout", MODE="0666"</code>
 
 We check if our user name is in dialout group
 <code>cat /etc/group | grep dialout</code>
