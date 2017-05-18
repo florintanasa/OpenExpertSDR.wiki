@@ -110,9 +110,9 @@ Now we create a file named 26-xSDR.rules with your favorite editor (nano or mous
 #and we add this lines
 
 #xSDR - rules for G11 SDR
-SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1971", GROUP="plugdev", MODE="0660"
+<code>SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1971", GROUP="plugdev", MODE="0660"</code>
 #xSDR - rules for G59 SDR
-SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1970", GROUP="plugdev", MODE="0660"
+<code>SUBSYSTEMS=="usb", ATTRS{idVendor}=="fffe", ATTRS{idProduct}=="1970", GROUP="plugdev", MODE="0660"</code>
 
 #after we save and close the file the users from group plugdev have access to write/read from device G59 or G11 but to load new modification for new users in linux is better to reboot in this moment
 
