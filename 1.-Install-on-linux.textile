@@ -68,6 +68,8 @@ This documentation was write for "Voyager Linux":http://voyagerlive.org/  based 
 <code>sudo apt-get install qt5-qmake</code>
 <code>sudo apt-get install qtbase5-dev-tools</code>
 <code>sudo apt-get install portaudio19-dev</code>
+# for Ubuntu also run
+<code>sudo apt-get install qtbase5-dev</code>
 
 #check what qt version you have
 
